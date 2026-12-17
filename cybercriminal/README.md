@@ -27,6 +27,7 @@ The purpose of this collection is to document how financially motivated threat a
 | Threat Actor     | Category                 | Primary Motivation  | Known Associations | Profile                       |
 | ---------------- | ------------------------ | ------------------- | ------------------ | ----------------------------- |
 | Scattered Spider | Cybercriminal Collective | Financial Extortion | BlackCat / ALPHV   | [View](./scattered-spider.md) |
+| ShinyHunters     | Data theft and extortion | Historically financial | —                  | [View](./shinyhunters.md)     |
 
 ---
 

@@ -35,15 +35,17 @@ Profiles are built from open-source intelligence (OSINT), including government a
 
 ### Cybercriminal Actors
 
-*Profiles coming soon.*
+| Actor | Motivation | Profile |
+|---|---|---|
+| Scattered Spider | Financial extortion | [View](./cybercriminal/scattered-spider.md) |
+| ShinyHunters | Data theft and extortion | [View](./cybercriminal/shinyhunters.md) |
 
 ---
 
-### Profiles In Progress
+### Related Coverage
 
 | Actor | Type | Status |
 |---|---|---|
-| Lazarus Group | Nation-State (DPRK) | Planned |
 | Play Ransomware | Cybercriminal | See [Ransomware TIC Brief](https://github.com/millie-altman/threat-intelligence-portfolio/blob/main/finished-intelligence/ransomware-tic-brief.md) |
 
 ---
@@ -78,10 +80,13 @@ threat-actor-profiles/
 ├── README.md                          ← this file
 │
 ├── nation-state/
+│   ├── apt29-cozy-bear.md             ← Russia | espionage
+│   ├── lazarus-group.md               ← DPRK | financial theft + espionage
 │   └── volt-typhoon.md                ← PRC | critical infrastructure
 │
 ├── cybercriminal/
-│   └── (coming soon)
+│   ├── scattered-spider.md
+│   └── shinyhunters.md
 │
 └── template/
     └── threat-actor-profile-template.md
