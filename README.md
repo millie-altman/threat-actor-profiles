@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives in [threat-intelligence-portfolio](https://github.com/millie-altman/threat-intelligence-portfolio/tree/main/threat-actor-profiles). This copy is kept so older links still work.
+
 # Threat Actor Profiles
 
 **Analyst:** Millie Altman | Threat Intelligence Research  
